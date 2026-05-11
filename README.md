@@ -1,4 +1,4 @@
-# Moodle PDFs Inline
+# Moodle PDFs Visualizer
 
 Extensión de Chrome que abre PDFs de Moodle inline en el navegador en lugar de forzar su descarga.
 

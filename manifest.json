@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Moodle PDFs Inline",
+  "name": "Moodle PDFs Visualizer",
   "version": "1.0",
   "description": "Abre PDFs de Moodle en el navegador en lugar de forzar la descarga",
   "permissions": ["storage", "scripting"],
